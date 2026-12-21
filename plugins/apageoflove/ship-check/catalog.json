@@ -1,0 +1,13 @@
+{
+  "en": {
+    "title": "Ship Check",
+    "description": "Pre-submission health check for MiniApp plugin authors: conflict markers, version consistency, README changelog placement, forbidden files, icon duplicates and git state — read-only, with evidence for every verdict.",
+    "credit": "[Apageoflove](https://github.com/Apageoflove)"
+  },
+  "zh-CN": {
+    "title": "插件交付体检台",
+    "description": "提 PR 前的只读自查：冲突标记、版本号一致、README 版本段位置、禁入文件、图标查重与 Git 状态，每项结论都给出证据行号。",
+    "credit": "[Apageoflove](https://github.com/Apageoflove)",
+    "readme": "README.zh-CN.md"
+  }
+}

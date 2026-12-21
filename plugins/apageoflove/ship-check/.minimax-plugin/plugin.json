@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "name": "ship-check",
+  "displayName": "插件交付体检台",
+  "version": "1.0.0",
+  "description": "提交 PR 前的只读自查：冲突标记、版本号一致、README 版本段位置、禁入文件、图标查重、Git 状态，逐项给出证据。",
+  "author": "Apageoflove",
+  "icon": "icon.png",
+  "category": "Other",
+  "exampleQueries": [
+    "体检一下这个插件能不能提 PR",
+    "检查这个插件目录有没有交付问题"
+  ],
+  "apps": [],
+  "mcpServers": [],
+  "skills": []
+}
